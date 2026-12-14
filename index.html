@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bollywood in the Soviet Union</title>
+<meta name="claude:search" content="An illustrated essay website on why Indian films like Awaara and Disco Dancer became hits in the Soviet Union after Stalin. The background is split: a red Soviet-style flag on the left and the Indian tricolor on the right, with the essay set on a paper column in the middle. Includes ticket figures, a timeline from 1953 to 1991, photo and video slots, and a works cited list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--red:#c8102e;--red2:#9e0b22;--gold:#ffd23f;--saf:#ff9933;--grn:#138808;--navy:#0a2a8a;
+--paper:light-dark(#fffdf8,#1b1715);--ink:light-dark(#1d1a17,#efe8de);--mute:light-dark(#5f574e,#b9ae9f);--rule:light-dark(#e6ddd0,#3a332d);--white:light-dark(#ffffff,#f1ece4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--red);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+
+/* split flag backdrop */
+#flag{position:fixed;inset:0;z-index:-1;display:grid;grid-template-columns:1fr 1fr}
+#flag .su{background:linear-gradient(90deg,var(--red2),var(--red) 60%);position:relative}
+#flag .in{display:grid;grid-template-rows:1fr 1fr 1fr;position:relative}
+#flag .in i:nth-child(1){background:var(--saf)}#flag .in i:nth-child(2){background:var(--white)}#flag .in i:nth-child(3){background:var(--grn)}
+#flag svg{position:absolute}
+#flag .su svg{top:9vh;left:5vw;width:min(17vw,190px)}
+#flag .in svg{top:50%;right:5vw;width:min(13vw,150px);transform:translateY(-50%)}
+:root[data-theme=dark] #flag{filter:brightness(.72)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #flag{filter:brightness(.72)}}
+
+/* hero */
+header{min-height:min(86vh,760px);display:grid;place-items:center;padding:56px max(5vw,16px)}
+.title{max-width:760px;text-align:center;background:var(--paper);padding:clamp(28px,5vw,56px);box-shadow:0 30px 60px -20px #0007;border-top:6px solid var(--red);border-bottom:6px solid var(--grn)}
+.title p.kick{margin:0 0 14px;font:600 15px/1.3 "Source Serif 4",serif;color:var(--mute);font-style:italic}
+h1{font:700 clamp(36px,6vw,58px)/1.05 Oswald,Impact,sans-serif;margin:0;color:var(--ink)}
+.title p.sub{font-size:clamp(17px,2.2vw,20px);margin:18px auto 0;max-width:34em;color:var(--mute)}
+.title p.by{margin:22px 0 0;font-size:15px;color:var(--mute)}
+
+/* essay column */
+main{max-width:820px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px -10px #0006}
+section{padding:clamp(28px,5vw,64px) clamp(18px,6vw,72px)}
+section+section{border-top:1px solid var(--rule)}
+h2{font:700 clamp(26px,3.6vw,34px)/1.1 Oswald,Impact,sans-serif;margin:0 0 18px}
+p{margin:0 0 1.1em}
+.lede::first-letter{float:left;font:700 4.4em/.82 Oswald,Impact,sans-serif;margin:.06em .1em 0 0;color:var(--red)}
+em{font-style:italic}
+
+nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
+nav .scroll{display:flex;gap:4px;max-width:820px;margin:0 auto;padding:0 clamp(10px,4vw,56px)}
+nav a{flex:none;display:block;padding:12px 10px;font:500 15px/1.2 Oswald,sans-serif;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
+nav a:hover,nav a:focus-visible{border-color:var(--saf);outline:none}
+
+/* figures */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin:6px 0 30px;background:var(--rule)}
+.stats div{background:var(--paper);padding:16px 12px}
+.stats b{display:block;font:700 clamp(30px,5vw,44px)/1 Oswald,sans-serif;color:var(--red)}
+.stats div:nth-child(2) b{color:var(--saf)}.stats div:nth-child(3) b{color:var(--grn)}
+.stats span{display:block;margin-top:6px;font-size:14px;line-height:1.35;color:var(--mute)}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+
+.bars{margin:8px 0 30px}
+.bars .row{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;align-items:center;margin:8px 0;font-size:15px}
+.bars .fill{height:30px;display:flex;align-items:center;justify-content:flex-end;padding:0 10px;color:#fff;font:500 15px Oswald,sans-serif;white-space:nowrap}
+.bars .cap{font-size:14px;color:var(--mute);margin-top:6px}
+
+.time{list-style:none;padding:0;margin:8px 0 30px;border-left:3px solid var(--saf)}
+.time li{position:relative;padding:0 0 14px 22px;font-size:16px}
+.time li::before{content:"";position:absolute;left:-8px;top:.45em;width:13px;height:13px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.time b{font-family:Oswald,sans-serif;font-weight:500;margin-right:8px}
+
+figure{margin:28px 0}
+figure .ph{aspect-ratio:16/9;display:grid;place-items:center;text-align:center;padding:16px;border:2px dashed var(--rule);color:var(--mute);font-size:15px}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+a.video{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:center;margin:28px 0;padding:16px;background:light-dark(#1d1a17,#0e0c0b);color:#fff;text-decoration:none;border-left:6px solid var(--saf)}
+a.video .play{width:72px;height:50px;border-radius:12px;background:#e62117;display:grid;place-items:center}
+a.video .play::after{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:4px}
+a.video strong{display:block;font:500 18px/1.25 Oswald,sans-serif}
+a.video span{font-size:14px;color:#cfc6ba}
+a.video:focus-visible,a.video:hover{outline:3px solid var(--gold)}
+.player{margin:28px 0}.player iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
+
+blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:4px solid var(--grn);font:italic 21px/1.45 "Source Serif 4",serif}
+
+.cited p{padding-left:2em;text-indent:-2em;font-size:15px;line-height:1.55;margin-bottom:.9em;overflow-wrap:anywhere}
+.cited a{color:var(--navy)}
+:root[data-theme=dark] .cited a{color:#9fb6ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cited a{color:#9fb6ff}}
+
+footer{padding:40px 16px 70px;text-align:center;color:#fff;font-size:15px}
+footer span{background:#0008;padding:6px 12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div id="flag" aria-hidden="true">
+  <div class="su">
+    <svg viewBox="0 0 100 100">
+      <polygon fill="none" stroke="#ffd23f" stroke-width="2.4" points="50,2 53.5,12.5 64.5,12.5 55.6,19 59,29.5 50,23 41,29.5 44.4,19 35.5,12.5 46.5,12.5"/>
+      <path fill="#ffd23f" d="M62 36c18 8 24 30 12 45-9 11-26 13-38 5l-8 8-5-5 8-8 4 4c10 6 23 4 30-4 9-11 5-28-6-35z"/>
+      <path fill="#ffd23f" d="M33 40l9-9 8 8-3 3 34 34-6 6-34-34-3 3z"/>
+    </svg>
+  </div>
+  <div class="in">
+    <i></i><i></i><i></i>
+    <svg viewBox="-50 -50 100 100">
+      <circle r="44" fill="none" stroke="#0a2a8a" stroke-width="5"/>
+      <circle r="7" fill="#0a2a8a"/>
+      <g id="spokes" stroke="#0a2a8a" stroke-width="2"></g>
+    </svg>
+  </div>
+</div>
+
+<header>
+  <div class="title">
+    <p class="kick">An essay for SASIAN 125</p>
+    <h1>When the Soviet Union fell for Bollywood</h1>
+    <p class="sub">How a non-communist nation made two of the three most popular films in Soviet history, and why audiences loved them even when critics didn't.</p>
+    <p class="by">December 2026</p>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="scroll">
+  <a href="#intro">Introduction</a><a href="#stalin">After Stalin</a><a href="#audiences">Audiences</a><a href="#critics">Critics</a><a href="#legacy">Legacy</a><a href="#cited">Works cited</a>
+</div></nav>
+
+<main>
+
+<section id="intro">
+  <h2>A friendship built at the movies</h2>
+  <p class="lede">As India westernizes and aligns more with the United States due to the looming presence of a more powerful and aggressive China, it can be hard to remember a time when India found a friend in the Soviet Union. This, however, was the case. After Joseph Stalin died in 1953 up to the fall of the USSR in 1991, the Indo-Soviet relationship flourished, in large part due to cinema. Indian movies were incredibly successful in the Soviet Union; in fact, of the foreign films that sold over 20 million Soviet tickets, 50 were Indian, more than from any other country (“List of Highest-Grossing Films”). Two of these films in particular stand above all others. <em>Awaara</em> (1951, released in the USSR in 1954), the third highest-grossing film in Soviet Union history, sold an estimated 100,000,000 tickets (“List of Highest-Grossing Films”). <em>Disco Dancer</em> (1982, released in the USSR in 1984), the second highest-grossing film in Soviet Union history, sold an estimated 120,000,000 tickets (“List of Highest-Grossing Films”).</p>
+
+  <div class="stats">
+    <div><b>50</b><span>Indian films sold over 20 million Soviet tickets, more than any other country</span></div>
+    <div><b>120M</b><span>estimated tickets for <em>Disco Dancer</em>, #2 all time in the USSR</span></div>
+    <div><b>100M</b><span>estimated tickets for <em>Awaara</em>, #3 all time in the USSR</span></div>
+  </div>
+
+  <p>To this day, both of these movies remain staples of pop culture in multiple former Soviet countries, and Raj Kapoor and Mithun Chakraborty are still beloved (Bhasthi; Dwyer). So why are two of the three most popular movies in Soviet Union history from India, a nation that wasn’t even communist? How did these movies get into the Soviet Union, a country known for its incredibly tight regulations, in the first place? In this essay, I go through both of these questions, along with some others. What I realized was that this relationship was way more complicated than I first expected: the Soviet state let Indian films in for diplomatic reasons, critics looked down on them, and audiences loved them anyway, because they offered an emotional escape that Soviet cinema couldn’t.</p>
+</section>
+
+<section id="stalin">
+  <h2>From indifference to a state visit</h2>
+  <p>Under Stalin’s brutal regime, India was about as important as Tuvalu is to the modern United States. Translation: Stalin didn’t care. He had other things to worry about, such as rebuilding after World War II. Stalin’s government was also deeply suspicious of foreigners in general, and it viewed India’s ruling Congress party as a bourgeois government still tied to Britain (Rajagopalan). Even if Stalin liked India and England for whatever reason, he most definitely wouldn’t have imported many Indian movies. Stalin ran a very tight ship floating on a sea of propaganda; foreign media could easily conflict with his messaging. Two Indian movies were actually imported under Stalin’s leadership, both of which were extremely progressive and didn’t do very well. The only reason they were allowed through was because legendary Soviet filmmaker Vsevolod Pudovkin vouched for them (Rajagopalan).</p>
+
+  <ol class="time">
+    <li><b>1953</b>Stalin dies; Khrushchev begins de-Stalinization</li>
+    <li><b>1954</b>First Indian film festival in Moscow; <em>Awaara</em> released in the USSR</li>
+    <li><b>1955</b>Nehru’s official state visit to the Soviet Union</li>
+    <li><b>1984</b><em>Disco Dancer</em> released in the USSR</li>
+    <li><b>1991</b>The Soviet Union falls</li>
+  </ol>
+
+  <p>After Stalin died in 1953, however, everything changed pretty much with the snap of a finger. Nikita Khrushchev, the next supreme leader, began his effort of de-Stalinization. Due to subsequent cultural liberalization, leaders began to favor the expansion of cinema (Rajagopalan). In 1954, the first Indian film festival took place in Moscow (Rajagopalan). The films screened at this festival, including <em>Awaara</em>, included topics of social justice that leaders in the Soviet Union really liked. This was evident by the fact that in 1955, Prime Minister of India Jawaharlal Nehru was invited on an official state visit to the Soviet Union. He became the first head of a non-communist nation to address a Soviet audience directly. During his speech, he said India’s freedom struggle was influenced by Lenin and the October Revolution (“Russia: Salaam Aleikum”).</p>
+
+  <figure id="photo-nehru">
+    <div class="ph">Photo slot: Nehru’s 1955 visit to the Soviet Union</div>
+  </figure>
+
+  <p>After this, there was a steady positive feedback loop of cultural exchange. More film festivals took place, major Indian celebrities and movie directors visited the Soviet Union, and cinema continued to be traded (Le). This was a huge win for the Soviet Union. They were able to entertain their masses and find a partnership in a country that was formerly thought to be aligned with the United Kingdom. They were also able to expand their soft power in India, as much Soviet literature began to circulate and do very well (Dwyer). India also benefited greatly from this relationship. Their film industry flourished, and they courted a major global power into supporting them, without ever creating a formal alliance.</p>
+</section>
+
+<section id="audiences">
+  <h2>Color in a gray world</h2>
+  <p>Interestingly, Soviet audiences were pro-Indian movies for reasons completely different from those of the government. The government wanted to import movies supporting similar ideologies to their own. It helped that key figures within the Indian film industry had communist ties (Dwyer). Meanwhile, the Soviet people were starving for something new. Indian movies felt colorful, had interesting music, and had romance (although not too much romance). On the contrary, movies produced within the Soviet Union were gray and boring. This was because of socialist realism, the official style that all Soviet art had to follow (Le). Indian cinema was thus seen as an escape to forget life for a little while. After Stalin’s death, audiences felt like they could finally experience emotions at the movies (Le).</p>
+
+  <p>People were happy that Stalin was gone, and they could suddenly see what the outside world looked like, which is what they got with <em>Awaara</em>. The main song of this movie, <em>Awaara Hoon</em>, is sung by a vagabond who says he’s homeless and unloved, yet he still has a sense of happiness about him. Raj Kapoor’s character suffers but keeps going. (By the way, people liked his character so much, apparently truck drivers would put his picture next to Stalin’s) (Le). Soviet audiences definitely related to this idea of finding comfort in a subpar situation. <em>Awaara</em> also turned India into a sort of fantasyland, and people really let their emotions run wild (Rajagopalan). In the Soviet Union, homes, clothes, cars, and practically everything else came standard and drab. India on screen was the complete opposite.</p>
+
+  <a class="video" data-yt="" id="video-awaara" href="https://www.youtube.com/results?search_query=Awaara+Hoon+Raj+Kapoor" target="_blank" rel="noopener">
+    <div class="play" aria-hidden="true"></div>
+    <div><strong>Watch: “Awaara Hoon” from <em>Awaara</em> (1951)</strong><span>Opens on YouTube</span></div>
+  </a>
+
+  <p><em>Disco Dancer</em> was loved for very similar reasons. It involved color, wealth, melodrama, and Western style (not from the United States, but rather a safer country) that the Soviet film industry couldn’t meet. In other words, Bollywood was able to fill underrepresented Soviet niches. <em>Disco Dancer</em> differed greatly in the generation it influenced: it was very popular amongst the younger generation. Soviet Russia used the song <em>Jimmy Jimmy</em> to bring more fun to the youth (Jagota).</p>
+
+  <a class="video" data-yt="" id="video-jimmy" href="https://www.youtube.com/results?search_query=Jimmy+Jimmy+Aaja+Aaja+Disco+Dancer" target="_blank" rel="noopener">
+    <div class="play" aria-hidden="true"></div>
+    <div><strong>Watch: “Jimmy Jimmy Aaja Aaja” from <em>Disco Dancer</em> (1982)</strong><span>Opens on YouTube</span></div>
+  </a>
+
+  <p>When Soviet fans of Indian cinema were interviewed about why they liked Bollywood movies, many pointed to <em>Dusha</em>, a word that has no direct English translation. The closest synonym I could seem to find was “soul,” but it seems like the word has a meaning more along the lines of emotional depth, sincerity, and warmth of heart. In other words, Indian movies were found to be emotionally honest in a way that state-approved films were not (Le).</p>
+
+  <div class="bars" aria-label="Estimated Soviet ticket sales">
+    <div class="row"><span><em>Disco Dancer</em></span><div class="fill" style="width:100%;background:var(--saf)">120M</div></div>
+    <div class="row"><span><em>Awaara</em></span><div class="fill" style="width:83.3%;background:var(--grn)">100M</div></div>
+    <div class="row"><span>20M threshold</span><div class="fill" style="width:16.7%;background:var(--red)">20M</div></div>
+    <p class="cap">Estimated Soviet tickets sold, against the 20 million mark that 50 Indian films passed (“List of Highest-Grossing Films”)</p>
+  </div>
+</section>
+
+<section id="critics">
+  <h2>The critics hated them. Audiences didn’t care.</h2>
+  <p>When I first realized just how popular Indian movies were in the Soviet Union, a tiny voice entered my head and started questioning how natural this viewership boom was. I wondered if the Soviet government or the film boards were pushing Indian cinema, and the citizens had no choice but to watch. If this was the case, I thought, it would really delegitimize any argument for true Soviet support of Bollywood. We would have a very basic and non-nuanced story: the Soviet Union wants a specific ideology, they push the ideology through hand-picked Indian movies, and the Soviet population watches.</p>
+  <p>However, as I did more reading on the topic, I learned that Soviet critics genuinely hated Indian movies. These critics were often mediators between the state and the public, and they had prestigious positions in Soviet magazines and newspapers (Kumar). Unlike critics in the free world, their job was to push people towards certain ideological media. The critics often claimed that Indian movies were too escapist and didn’t actually address any real social problems (Kumar). This conflicted with Socialist Realism, under which art was required to serve society. Critics also claimed that Indian movies were unsophisticated and essentially made audiences dumber (Kumar). I found this claim very interesting because it was the exact same reason critics in the West stayed away from Bollywood for such a long time. Soviet film enjoyers actually clashed with the critics on these points. They wrote to magazines and newspapers in support of these movies, and actually criticized the critics (Kumar).</p>
+
+  <figure id="photo-disco">
+    <div class="ph">Photo slot: <em>Disco Dancer</em> poster or Mithun Chakraborty</div>
+  </figure>
+</section>
+
+<section id="legacy">
+  <h2>Nostalgia, and a slight resurgence</h2>
+  <p>Overall, the Soviet Union is a great case study on just how far Bollywood Cinema can travel. Today, Bollywood movies aren’t nearly as popular in Russia and former Soviet nations as they used to be. After the fall of the Soviet Union in 1991, residents suddenly got a hold of every single popular Hollywood movie they had missed out on. These older Bollywood movies do live on in nostalgia, though, and nostalgia is still a very powerful thing. Vladimir Putin himself mentioned how Russia has a dedicated channel for running Indian movies 24/7 (“Russia Could Discuss”). As Russia and India get more involved with BRICS, and major Hollywood studios continue to withhold their films from Russia (Coyle), there has been a slight resurgence of Indian cinema in Russia (Dwyer). I think it will take some more time to see if anything real will come from it.</p>
+  <p>Even though the USSR was the first country Bollywood cinema really got hooked on, many other nations have enjoyed it since. No matter where or how they consumed it, it’s always a pleasure to hear how Indian cinema has influenced others. Whether it’s my dad's coworker who watched <em>Sholay</em> illegally in the oppressive Iranian regime without understanding any Hindi, my Chinese lab mentor who loved <em>3 Idiots</em> because he could relate to the stringent educational qualms, or the other students in SASIAN 125, everyone has their own unique Indian movie story.</p>
+</section>
+
+<section id="cited" class="cited">
+  <h2>Works cited</h2>
+  <p>Bhasthi, Deepa. “Bollywood Affair: How Indian Cinema Arrived in the U.S.S.R.” <em>The Moscow Times</em>, 31 Aug. 2015, <a href="https://www.themoscowtimes.com/2015/08/31/bollywood-affair-how-indian-cinema-arrived-in-the-ussr-a49262">www.themoscowtimes.com/2015/08/31/bollywood-affair-how-indian-cinema-arrived-in-the-ussr-a49262</a>.</p>
+  <p>Coyle, Jake. “Film Studios Halt Russian Opening of New Releases, Including ‘The Batman.’” <em>PBS NewsHour</em>, Associated Press, 1 Mar. 2022, <a href="https://www.pbs.org/newshour/arts/film-studios-halt-russian-opening-of-new-releases-including-the-batman">www.pbs.org/newshour/arts/film-studios-halt-russian-opening-of-new-releases-including-the-batman</a>.</p>
+  <p>Dwyer, Rachel. “Mise-en-Soviet.” <em>Open</em>, updated 6 May 2022, <a href="https://openthemagazine.com/cinema/mise-en-soviet">openthemagazine.com/cinema/mise-en-soviet</a>.</p>
+  <p>Jagota, Vrinda. “‘Jimmy Jimmy Aaja Aaja,’ the Bollywood Disco Track That Never Dies.” <em>The Juggernaut</em>, 16 June 2023, <a href="https://thejuggernaut.com/disco-dancer-jimmy-jimmy-aaja-aaja-bappi-lahiri-bollywood-music">thejuggernaut.com/disco-dancer-jimmy-jimmy-aaja-aaja-bappi-lahiri-bollywood-music</a>.</p>
+  <p>Kumar, Ramesh. Review of <em>Leave Disco Dancer Alone! Indian Cinema and Soviet Movie-Going after Stalin</em>, by Sudha Rajagopalan. <em>Seminar</em>, no. 598, 2009, <a href="https://india-seminar.com/2009/598/598_books.htm">https://india-seminar.com/2009/598/598_books.htm</a>.</p>
+  <p>Le, Vivian, producer. “From Bombay with Love.” <em>99% Invisible</em>, episode 353, 7 May 2019, <a href="https://99percentinvisible.org/episode/from-bombay-with-love/">99percentinvisible.org/episode/from-bombay-with-love/</a>.</p>
+  <p>“List of Highest-Grossing Films in the Soviet Union.” <em>Wikipedia</em>, Wikimedia Foundation, <a href="https://www.wikiwand.com/en/List_of_highest-grossing_films_in_the_Soviet_Union">www.wikiwand.com/en/List_of_highest-grossing_films_in_the_Soviet_Union</a>. Accessed 13 Dec. 2026.</p>
+  <p>Rajagopalan, Sudha. “‘In Our Grey Lives, We Happened into a Fantasy World’: Why the Soviet Union Fell for Indian Cinema.” <em>Scroll.in</em>, 16 Feb. 2017, <a href="https://scroll.in/reel/828601">scroll.in/reel/828601</a>.</p>
+  <p>“Russia Could Discuss Boosting Bollywood When Putin Meets Modi Next Week.” <em>Business Standard</em>, Press Trust of India, 19 Oct. 2024, <a href="https://www.business-standard.com/entertainment/russia-could-discuss-boosting-bollywood-when-putin-meets-modi-next-week-124101900002_1.html">www.business-standard.com/entertainment/russia-could-discuss-boosting-bollywood-when-putin-meets-modi-next-week-124101900002_1.html</a>.</p>
+  <p>“Russia: Salaam Aleikum.” <em>Time</em>, 4 July 1955, <a href="https://content.time.com/time/subscriber/article/0,33009,807243-2,00.html">content.time.com/time/subscriber/article/0,33009,807243-2,00.html</a>.</p>
+</section>
+
+</main>
+
+<footer><span>SASIAN 125 · December 2026</span></footer>
+
+<script>
+{
+  const g=document.getElementById('spokes');
+  for(const a of document.querySelectorAll('a.video[data-yt]')){
+    const id=a.dataset.yt;if(!id)continue;
+    const f=document.createElement('figure');f.className='player';f.id=a.id;
+    const t=a.querySelector('strong').innerHTML;
+    f.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}" title="${a.querySelector('strong').textContent.replace(/"/g,'&quot;')}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe><figcaption>${t}</figcaption>`;
+    a.replaceWith(f);
+  }
+  g.innerHTML=Array.from({length:24},(_,i)=>{const a=i*Math.PI/12;return `<line x1="0" y1="0" x2="${(44*Math.cos(a)).toFixed(2)}" y2="${(44*Math.sin(a)).toFixed(2)}"/>`}).join('');
+}
+</script>
+</body>
+</html>
